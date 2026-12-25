@@ -2,6 +2,11 @@
 
 **[▶ 12-page report](https://www.linkedin.com/feed/update/urn:li:activity:7424827945623527424/)**　 · 　[Interpretation notes](docs/review.md)　 · 　[Project entry](https://www.linkedin.com/in/malak-anwer/details/projects/)
 
+<p align="center">
+  <a href="https://www.linkedin.com/feed/update/urn:li:activity:7424827945623527424/"><img src="assets/regression.jpg" width="210" alt="Scatter plot with a downward fitted regression line"></a><br>
+  <sub><a href="https://www.linkedin.com/feed/update/urn:li:activity:7424827945623527424/">Vaccination coverage and death rate · Regression plot from the team report</a></sub>
+</p>
+
 ## What changed as vaccination coverage rose?
 
 The team found a **negative correlation of −0.63** between vaccination coverage and reported COVID-19 death rates in the US. Death rates also varied less in later years.
