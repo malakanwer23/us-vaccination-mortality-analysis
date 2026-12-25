@@ -1,14 +1,14 @@
 # US COVID-19 vaccination and mortality, 2020–2023
 
+[![The reported correlation of −0.63 lies between −1 and zero on the correlation scale. The analysis used 878 US observations.](assets/correlation-scale.svg)](https://www.linkedin.com/feed/update/urn:li:activity:7424827945623527424/)
+
 Across 878 observations, our team found a **correlation of −0.63** between vaccination coverage and reported COVID-19 death rates. Death rates tended to be lower when coverage was higher.
 
 [Read the 12-page report](https://www.linkedin.com/feed/update/urn:li:activity:7424827945623527424/) · [Review the statistical assumptions](docs/review.md)
 
 ## Reading the scatter plot
 
-[![US vaccination coverage against death rates, with the fitted regression line sloping downwards](assets/regression.jpg)](https://www.linkedin.com/feed/update/urn:li:activity:7424827945623527424/)
-
-The red line slopes down, but the points at the right of the plot still span a wide range of death rates. Coverage alone leaves much of that variation unexplained.
+[![The fitted line slopes down, but death rates vary even at similar levels of vaccination coverage.](assets/reading-the-plot.svg)](https://www.linkedin.com/feed/update/urn:li:activity:7424827945623527424/)
 
 We used **R** to summarize data from Our World in Data, compare distributions over time and fit a simple linear regression. We also observed less variation in death rates in the later years.
 
