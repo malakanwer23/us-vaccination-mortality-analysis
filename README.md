@@ -1,19 +1,23 @@
-# Vaccination coverage and COVID-19 mortality in the US
+![Vaccination & mortality · United States  /  2020–2023  /  R](assets/overview.svg)
 
-**R · 2020–2023 · 878 observations · Our World in Data**
+**[▶ 12-page report](https://www.linkedin.com/feed/update/urn:li:activity:7424827945623527424/)**　 · 　[Interpretation notes](docs/review.md)　 · 　[Project entry](https://www.linkedin.com/in/malak-anwer/details/projects/)
 
-How did reported death rates vary with vaccination coverage? The team’s statistical analysis found a negative correlation of **r = −0.63**. Observations with higher coverage tended to have lower mortality. The team also reported less variability in death rates in later years.
+## What changed as vaccination coverage rose?
 
-## Analytical approach
+The team found a **negative correlation of −0.63** between vaccination coverage and reported COVID-19 death rates in the US. Death rates also varied less in later years.
 
-1. Explore the distributions and changes over time.
-2. Summarize the variables with descriptive statistics.
-3. Measure association using correlation and fit a simple linear regression.
+> **Interpretation** · This association alone cannot establish causation. Both measures changed over time, and aggregate data cannot estimate an individual’s vaccine protection.
 
-These aggregate observations cannot establish causation or estimate individual vaccine effectiveness. Coverage and mortality both changed over time, so a common time trend could affect the association.
+### Study design
 
-## Evidence and scope
+| Step | Approach |
+| --- | --- |
+| Data | 878 observations from Our World in Data, 2020–2023 |
+| Exploration | Descriptive statistics and visual comparisons over time |
+| Modeling | Correlation analysis and simple linear regression in R |
 
-[LinkedIn post with the 12-page report](https://www.linkedin.com/feed/update/urn:li:activity:7424827945623527424/) · [Interpretation notes](docs/review.md)
+The [interpretation notes](docs/review.md) explain what the coefficient means and how to check for time trends. The reported findings come from the team’s analysis. The original R scripts and data snapshot are unavailable here.
 
-The figures come from the [team project summary](https://www.linkedin.com/in/malak-anwer/details/projects/). The original R scripts and data snapshot were unavailable, so the results have not been independently reproduced.
+---
+
+**More from Malak Anwer**　 · 　[Oracle](https://github.com/malakanwer23/oracle-forms-database)　 · 　[Void Warrior](https://github.com/malakanwer23/void-warrior-sfml)　 · 　[Credentials](https://github.com/malakanwer23/learning-and-credentials)
